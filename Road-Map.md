@@ -12,13 +12,11 @@ v0.2
 * [X] Console output generate result.
 
 v0.3
-* [ ] Customize table column to generate
+* [X] Customize table column to generate
+* [X] Add some popular plugins and configurable. 
 
 v0.4
 * [ ] Multi table generate at the same time
 
 v0.5
-* [ ] Add some popular plugins, such as offset/limit plugin
-
-v0.6
 * [ ] Add UI documentation to each field meaning
